@@ -1,6 +1,5 @@
 <p align="center">
     <img src= "https://asset.msi.com/resize/image/global/product/product_1_20181206104840_5c088e085f9e0.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png">
-    <img src= "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/MacOS_wordmark_%282017%29.svg/512px-MacOS_wordmark_%282017%29.svg.png">
 </p>
 
 # 🍎 MSI PS63 Modern 8RC - Hackintosh
